@@ -1,0 +1,1133 @@
+{
+ "generated": "2026-12-07 21:54",
+ "courses": [
+  {
+   "slug": "mgcc_v10",
+   "title": "Marbella Country Club",
+   "holes": [
+    {
+     "hole": 1,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h01_still_001.jpg",
+       "thumb": "img/mgcc_v10/h01_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h01_still_156.jpg",
+       "thumb": "img/mgcc_v10/h01_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h01_still_318.jpg",
+       "thumb": "img/mgcc_v10/h01_still_318_t.jpg",
+       "label": "eye level frame 318"
+      },
+      {
+       "big": "img/mgcc_v10/h01_still_534.jpg",
+       "thumb": "img/mgcc_v10/h01_still_534_t.jpg",
+       "label": "eye level frame 534"
+      },
+      {
+       "big": "img/mgcc_v10/h01_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h01_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 2,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h02_still_001.jpg",
+       "thumb": "img/mgcc_v10/h02_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h02_still_156.jpg",
+       "thumb": "img/mgcc_v10/h02_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h02_still_367.jpg",
+       "thumb": "img/mgcc_v10/h02_still_367_t.jpg",
+       "label": "eye level frame 367"
+      },
+      {
+       "big": "img/mgcc_v10/h02_still_624.jpg",
+       "thumb": "img/mgcc_v10/h02_still_624_t.jpg",
+       "label": "eye level frame 624"
+      },
+      {
+       "big": "img/mgcc_v10/h02_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h02_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 3,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h03_still_001.jpg",
+       "thumb": "img/mgcc_v10/h03_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h03_still_156.jpg",
+       "thumb": "img/mgcc_v10/h03_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h03_still_265.jpg",
+       "thumb": "img/mgcc_v10/h03_still_265_t.jpg",
+       "label": "eye level frame 265"
+      },
+      {
+       "big": "img/mgcc_v10/h03_still_439.jpg",
+       "thumb": "img/mgcc_v10/h03_still_439_t.jpg",
+       "label": "eye level frame 439"
+      },
+      {
+       "big": "img/mgcc_v10/h03_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h03_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 4,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h04_still_001.jpg",
+       "thumb": "img/mgcc_v10/h04_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h04_still_156.jpg",
+       "thumb": "img/mgcc_v10/h04_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h04_still_308.jpg",
+       "thumb": "img/mgcc_v10/h04_still_308_t.jpg",
+       "label": "eye level frame 308"
+      },
+      {
+       "big": "img/mgcc_v10/h04_still_517.jpg",
+       "thumb": "img/mgcc_v10/h04_still_517_t.jpg",
+       "label": "eye level frame 517"
+      },
+      {
+       "big": "img/mgcc_v10/h04_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h04_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 5,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h05_still_001.jpg",
+       "thumb": "img/mgcc_v10/h05_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h05_still_156.jpg",
+       "thumb": "img/mgcc_v10/h05_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h05_still_338.jpg",
+       "thumb": "img/mgcc_v10/h05_still_338_t.jpg",
+       "label": "eye level frame 338"
+      },
+      {
+       "big": "img/mgcc_v10/h05_still_571.jpg",
+       "thumb": "img/mgcc_v10/h05_still_571_t.jpg",
+       "label": "eye level frame 571"
+      },
+      {
+       "big": "img/mgcc_v10/h05_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h05_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 6,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h06_still_001.jpg",
+       "thumb": "img/mgcc_v10/h06_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h06_still_156.jpg",
+       "thumb": "img/mgcc_v10/h06_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h06_still_367.jpg",
+       "thumb": "img/mgcc_v10/h06_still_367_t.jpg",
+       "label": "eye level frame 367"
+      },
+      {
+       "big": "img/mgcc_v10/h06_still_624.jpg",
+       "thumb": "img/mgcc_v10/h06_still_624_t.jpg",
+       "label": "eye level frame 624"
+      },
+      {
+       "big": "img/mgcc_v10/h06_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h06_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 7,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h07_still_001.jpg",
+       "thumb": "img/mgcc_v10/h07_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h07_still_156.jpg",
+       "thumb": "img/mgcc_v10/h07_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h07_still_356.jpg",
+       "thumb": "img/mgcc_v10/h07_still_356_t.jpg",
+       "label": "eye level frame 356"
+      },
+      {
+       "big": "img/mgcc_v10/h07_still_604.jpg",
+       "thumb": "img/mgcc_v10/h07_still_604_t.jpg",
+       "label": "eye level frame 604"
+      },
+      {
+       "big": "img/mgcc_v10/h07_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h07_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 8,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h08_still_001.jpg",
+       "thumb": "img/mgcc_v10/h08_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h08_still_156.jpg",
+       "thumb": "img/mgcc_v10/h08_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h08_still_309.jpg",
+       "thumb": "img/mgcc_v10/h08_still_309_t.jpg",
+       "label": "eye level frame 309"
+      },
+      {
+       "big": "img/mgcc_v10/h08_still_519.jpg",
+       "thumb": "img/mgcc_v10/h08_still_519_t.jpg",
+       "label": "eye level frame 519"
+      },
+      {
+       "big": "img/mgcc_v10/h08_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h08_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 9,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h09_still_001.jpg",
+       "thumb": "img/mgcc_v10/h09_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h09_still_156.jpg",
+       "thumb": "img/mgcc_v10/h09_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h09_still_281.jpg",
+       "thumb": "img/mgcc_v10/h09_still_281_t.jpg",
+       "label": "eye level frame 281"
+      },
+      {
+       "big": "img/mgcc_v10/h09_still_467.jpg",
+       "thumb": "img/mgcc_v10/h09_still_467_t.jpg",
+       "label": "eye level frame 467"
+      },
+      {
+       "big": "img/mgcc_v10/h09_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h09_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 10,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h10_still_001.jpg",
+       "thumb": "img/mgcc_v10/h10_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h10_still_156.jpg",
+       "thumb": "img/mgcc_v10/h10_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h10_still_307.jpg",
+       "thumb": "img/mgcc_v10/h10_still_307_t.jpg",
+       "label": "eye level frame 307"
+      },
+      {
+       "big": "img/mgcc_v10/h10_still_514.jpg",
+       "thumb": "img/mgcc_v10/h10_still_514_t.jpg",
+       "label": "eye level frame 514"
+      },
+      {
+       "big": "img/mgcc_v10/h10_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h10_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 11,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h11_still_001.jpg",
+       "thumb": "img/mgcc_v10/h11_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h11_still_156.jpg",
+       "thumb": "img/mgcc_v10/h11_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h11_still_282.jpg",
+       "thumb": "img/mgcc_v10/h11_still_282_t.jpg",
+       "label": "eye level frame 282"
+      },
+      {
+       "big": "img/mgcc_v10/h11_still_469.jpg",
+       "thumb": "img/mgcc_v10/h11_still_469_t.jpg",
+       "label": "eye level frame 469"
+      },
+      {
+       "big": "img/mgcc_v10/h11_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h11_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 12,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h12_still_001.jpg",
+       "thumb": "img/mgcc_v10/h12_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h12_still_156.jpg",
+       "thumb": "img/mgcc_v10/h12_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h12_still_359.jpg",
+       "thumb": "img/mgcc_v10/h12_still_359_t.jpg",
+       "label": "eye level frame 359"
+      },
+      {
+       "big": "img/mgcc_v10/h12_still_610.jpg",
+       "thumb": "img/mgcc_v10/h12_still_610_t.jpg",
+       "label": "eye level frame 610"
+      },
+      {
+       "big": "img/mgcc_v10/h12_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h12_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 13,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h13_still_001.jpg",
+       "thumb": "img/mgcc_v10/h13_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h13_still_156.jpg",
+       "thumb": "img/mgcc_v10/h13_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h13_still_367.jpg",
+       "thumb": "img/mgcc_v10/h13_still_367_t.jpg",
+       "label": "eye level frame 367"
+      },
+      {
+       "big": "img/mgcc_v10/h13_still_624.jpg",
+       "thumb": "img/mgcc_v10/h13_still_624_t.jpg",
+       "label": "eye level frame 624"
+      },
+      {
+       "big": "img/mgcc_v10/h13_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h13_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 14,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h14_still_001.jpg",
+       "thumb": "img/mgcc_v10/h14_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h14_still_156.jpg",
+       "thumb": "img/mgcc_v10/h14_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h14_still_353.jpg",
+       "thumb": "img/mgcc_v10/h14_still_353_t.jpg",
+       "label": "eye level frame 353"
+      },
+      {
+       "big": "img/mgcc_v10/h14_still_598.jpg",
+       "thumb": "img/mgcc_v10/h14_still_598_t.jpg",
+       "label": "eye level frame 598"
+      },
+      {
+       "big": "img/mgcc_v10/h14_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h14_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 15,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h15_still_001.jpg",
+       "thumb": "img/mgcc_v10/h15_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h15_still_156.jpg",
+       "thumb": "img/mgcc_v10/h15_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h15_still_335.jpg",
+       "thumb": "img/mgcc_v10/h15_still_335_t.jpg",
+       "label": "eye level frame 335"
+      },
+      {
+       "big": "img/mgcc_v10/h15_still_566.jpg",
+       "thumb": "img/mgcc_v10/h15_still_566_t.jpg",
+       "label": "eye level frame 566"
+      },
+      {
+       "big": "img/mgcc_v10/h15_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h15_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 16,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h16_still_001.jpg",
+       "thumb": "img/mgcc_v10/h16_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h16_still_156.jpg",
+       "thumb": "img/mgcc_v10/h16_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h16_still_295.jpg",
+       "thumb": "img/mgcc_v10/h16_still_295_t.jpg",
+       "label": "eye level frame 295"
+      },
+      {
+       "big": "img/mgcc_v10/h16_still_493.jpg",
+       "thumb": "img/mgcc_v10/h16_still_493_t.jpg",
+       "label": "eye level frame 493"
+      },
+      {
+       "big": "img/mgcc_v10/h16_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h16_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 17,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h17_still_001.jpg",
+       "thumb": "img/mgcc_v10/h17_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h17_still_156.jpg",
+       "thumb": "img/mgcc_v10/h17_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h17_still_367.jpg",
+       "thumb": "img/mgcc_v10/h17_still_367_t.jpg",
+       "label": "eye level frame 367"
+      },
+      {
+       "big": "img/mgcc_v10/h17_still_624.jpg",
+       "thumb": "img/mgcc_v10/h17_still_624_t.jpg",
+       "label": "eye level frame 624"
+      },
+      {
+       "big": "img/mgcc_v10/h17_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h17_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 18,
+     "shots": [
+      {
+       "big": "img/mgcc_v10/h18_still_001.jpg",
+       "thumb": "img/mgcc_v10/h18_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/mgcc_v10/h18_still_156.jpg",
+       "thumb": "img/mgcc_v10/h18_still_156_t.jpg",
+       "label": "eye level frame 156"
+      },
+      {
+       "big": "img/mgcc_v10/h18_still_358.jpg",
+       "thumb": "img/mgcc_v10/h18_still_358_t.jpg",
+       "label": "eye level frame 358"
+      },
+      {
+       "big": "img/mgcc_v10/h18_still_608.jpg",
+       "thumb": "img/mgcc_v10/h18_still_608_t.jpg",
+       "label": "eye level frame 608"
+      },
+      {
+       "big": "img/mgcc_v10/h18_still_sea.jpg",
+       "thumb": "img/mgcc_v10/h18_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    }
+   ]
+  },
+  {
+   "slug": "guadalmina_south_lidar",
+   "title": "Guadalmina South",
+   "holes": [
+    {
+     "hole": 1,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h01_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h01_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h01_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h01_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h01_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h01_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h01_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h01_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h01_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h01_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 2,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h02_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h02_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h02_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h02_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h02_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h02_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h02_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h02_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h02_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h02_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 3,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h03_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h03_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h03_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h03_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h03_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h03_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h03_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h03_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h03_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h03_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 4,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h04_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h04_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h04_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h04_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h04_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h04_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h04_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h04_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h04_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h04_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 5,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h05_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h05_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h05_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h05_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h05_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h05_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h05_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h05_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h05_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h05_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 6,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h06_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h06_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h06_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h06_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h06_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h06_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h06_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h06_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h06_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h06_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 7,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h07_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h07_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h07_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h07_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h07_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h07_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h07_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h07_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h07_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h07_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 8,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h08_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h08_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h08_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h08_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h08_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h08_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h08_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h08_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h08_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h08_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 9,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h09_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h09_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h09_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h09_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h09_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h09_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h09_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h09_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h09_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h09_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 10,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h10_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h10_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h10_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h10_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h10_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h10_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h10_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h10_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h10_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h10_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 11,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h11_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h11_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h11_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h11_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h11_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h11_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h11_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h11_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h11_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h11_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 12,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h12_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h12_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h12_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h12_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h12_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h12_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h12_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h12_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h12_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h12_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 13,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h13_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h13_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h13_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h13_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h13_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h13_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h13_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h13_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h13_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h13_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 14,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h14_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h14_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h14_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h14_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h14_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h14_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h14_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h14_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h14_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h14_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 15,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h15_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h15_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h15_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h15_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h15_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h15_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h15_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h15_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h15_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h15_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 16,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h16_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h16_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h16_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h16_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h16_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h16_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h16_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h16_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h16_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h16_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 17,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h17_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h17_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h17_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h17_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h17_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h17_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h17_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h17_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h17_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h17_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    },
+    {
+     "hole": 18,
+     "shots": [
+      {
+       "big": "img/guadalmina_south_lidar/h18_still_001.jpg",
+       "thumb": "img/guadalmina_south_lidar/h18_still_001_t.jpg",
+       "label": "aerial"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h18_still_120.jpg",
+       "thumb": "img/guadalmina_south_lidar/h18_still_120_t.jpg",
+       "label": "eye level frame 120"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h18_still_240.jpg",
+       "thumb": "img/guadalmina_south_lidar/h18_still_240_t.jpg",
+       "label": "eye level frame 240"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h18_still_330.jpg",
+       "thumb": "img/guadalmina_south_lidar/h18_still_330_t.jpg",
+       "label": "eye level frame 330"
+      },
+      {
+       "big": "img/guadalmina_south_lidar/h18_still_sea.jpg",
+       "thumb": "img/guadalmina_south_lidar/h18_still_sea_t.jpg",
+       "label": "sea view"
+      }
+     ],
+     "video": null
+    }
+   ]
+  }
+ ]
+}
