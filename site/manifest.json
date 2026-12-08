@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08 02:30",
+ "generated": "2026-12-08 02:58",
  "courses": [
   {
    "slug": "mgcc_v10",
@@ -585,6 +585,11 @@
      "hole": 17,
      "shots": [
       {
+       "big": "img/mgcc_v10/h17_sea.jpg",
+       "thumb": "img/mgcc_v10/h17_sea_t.jpg",
+       "label": "eye level sea"
+      },
+      {
        "big": "img/mgcc_v10/h17_still_001.jpg",
        "thumb": "img/mgcc_v10/h17_still_001_t.jpg",
        "label": "aerial"
@@ -610,11 +615,16 @@
        "label": "sea view"
       }
      ],
-     "video": null
+     "video": "video/mgcc_v10/hole-17.mp4"
     },
     {
      "hole": 18,
      "shots": [
+      {
+       "big": "img/mgcc_v10/h18_sea.jpg",
+       "thumb": "img/mgcc_v10/h18_sea_t.jpg",
+       "label": "eye level sea"
+      },
       {
        "big": "img/mgcc_v10/h18_still_001.jpg",
        "thumb": "img/mgcc_v10/h18_still_001_t.jpg",
@@ -641,7 +651,7 @@
        "label": "sea view"
       }
      ],
-     "video": null
+     "video": "video/mgcc_v10/hole-18.mp4"
     }
    ]
   }
